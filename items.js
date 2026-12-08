@@ -102,6 +102,12 @@ window.marketplaceItems = {
             "item-type": "Breed Change",
             "keyword": "Ancient"        
         },
+        {
+            "keyword": "Vigil",
+            "name": "Ancient: Vigil",
+            "price": 233750,
+            "item-type": "Breed Change",
+        }
     ],
     "primary": [
         {
@@ -1607,6 +1613,539 @@ window.marketplaceItems = {
             "name": "Thorntail: Vipera",
             "price": 99875,
             "keyword": "Thorntail"
+        },
+
+        // misc primaries
+
+        {
+            "name": "Aberration: Checkers",
+            "price": 68000,
+            "keyword": "Aberration"
+        },
+        {
+            "name": "Aberration: Jupiter",
+            "price": 97750,
+            "keyword": "Aberration"
+        },
+        {
+            "name": "Aberration: Sphinxmoth",
+            "price": 89250,
+            "keyword": "Aberration"
+        },
+        {
+            "name": "Aether: Criculaworm",
+            "price": 85000,
+            "keyword": "Aether"
+        },
+        {
+            "name": "Aether: Sphinxmoth",
+            "price": 89250,
+            "keyword": "Aether"
+        },
+        {
+            "name": "Auraboa: Checkers",
+            "price": 68000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Cherub",
+            "price": 78625,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Criculaworm",
+            "price": 85000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Jupiter",
+            "price": 97750,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Ragged",
+            "price": 85000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Sphinxmoth",
+            "price": 89250,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Spool",
+            "price": 85000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Banescale: Checkers",
+            "price": 68000,
+            "keyword": "Banescale"
+        },
+        {
+            "name": "Banescale: Jupiter",
+            "price": 97750,
+            "keyword": "Banescale"
+        },
+        {
+            "name": "Banescale: Sphinxmoth",
+            "price": 89250,
+            "keyword": "Banescale"
+        },
+        {
+            "name": "Chorus: Begonia",
+            "price": 97750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Boa",
+            "price": 72250,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Caterpillar",
+            "price": 89250,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Checkers",
+            "price": 68000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Cherub",
+            "price": 78625,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Cinder",
+            "price": 85000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Confetti",
+            "price": 89250,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Flaunt",
+            "price": 85000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Laced",
+            "price": 59500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Marble",
+            "price": 76500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Mosaic",
+            "price": 127500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Piebald",
+            "price": 99875,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Ragged",
+            "price": 85000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Rattlesnake",
+            "price": 102000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Sphinxmoth",
+            "price": 89250,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Spool",
+            "price": 85000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Strike",
+            "price": 93500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Swirl",
+            "price": 63750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Tapir",
+            "price": 78625,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Varnish",
+            "price": 85000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Wrought",
+            "price": 59500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Dusthide: Arapaima",
+            "price": 78625,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Chord",
+            "price": 89250,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Criculaworm",
+            "price": 85000,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Jaguar",
+            "price": 59500,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Marble",
+            "price": 76500,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Ragged",
+            "price": 85000,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Rattlesnake",
+            "price": 102000,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Sphinxmoth",
+            "price": 89250,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Swirl",
+            "price": 63750,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Tapir",
+            "price": 78625,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Vipera",
+            "price": 99875,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Everlux: Boa",
+            "price": 72250,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Chord",
+            "price": 89250,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Falcon",
+            "price": 72250,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Jaguar",
+            "price": 59500,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Ragged",
+            "price": 85000,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Rattlesnake",
+            "price": 102000,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Gaoler: Jupiter",
+            "price": 97750,
+            "keyword": "Gaoler"
+        },
+        {
+            "name": "Gaoler: Sphinxmoth",
+            "price": 89250,
+            "keyword": "Gaoler"
+        },
+        {
+            "name": "Primary: Caterpillar",
+            "price": 178500,
+            "keyword": "Modern"
+        },
+        {
+            "name": "Primary: Criculaworm",
+            "price": 170000,
+            "keyword": "Modern"
+        },
+        {
+            "name": "Primary: Ragged",
+            "price": 170000,
+            "keyword": "Modern"
+        },
+        {
+            "name": "Primary: Sphinxmoth",
+            "price": 178500,
+            "keyword": "Modern"
+        },
+        {
+            "name": "Sandsurge: Criculaworm",
+            "price": 85000,
+            "keyword": "Sandsurge"
+        },
+        {
+            "name": "Thorntail: Arapaima",
+            "price": 78625,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Bar",
+            "price": 106250,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Boa",
+            "price": 72250,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Caiman",
+            "price": 78625,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Cherub",
+            "price": 78625,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Chord",
+            "price": 89250,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Cinder",
+            "price": 85000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Criculaworm",
+            "price": 85000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Fade",
+            "price": 53125,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Ink",
+            "price": 99875,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Jaguar",
+            "price": 59500,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Marble",
+            "price": 76500,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Piebald",
+            "price": 99875,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Radio",
+            "price": 76500,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Ragged",
+            "price": 85000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Rattlesnake",
+            "price": 102000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Ripple",
+            "price": 106250,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Splatter",
+            "price": 80750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Tapir",
+            "price": 78625,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Varnish",
+            "price": 85000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Vipera",
+            "price": 99875,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Undertide: Criculaworm",
+            "price": 85000,
+            "keyword": "Undertide"
+        },
+        {
+            "name": "Undertide: Sphinxmoth",
+            "price": 89250,
+            "keyword": "Undertide"
+        },
+        {
+            "name": "Veilspun: Checkers",
+            "price": 68000,
+            "keyword": "Veilspun"
+        },
+        {
+            "name": "Veilspun: Ragged",
+            "price": 85000,
+            "keyword": "Veilspun"
+        },
+        {
+            "name": "Vigil: Arapaima",
+            "price": 78625,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Bar",
+            "price": 106250,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Caterpillar",
+            "price": 89250,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Checkers",
+            "price": 68000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Cinder",
+            "price": 85000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Clown",
+            "price": 74375,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Criculaworm",
+            "price": 85000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Fade",
+            "price": 53125,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Jaguar",
+            "price": 59500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Leopard",
+            "price": 59500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Marble",
+            "price": 76500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Patina",
+            "price": 94350,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Piebald",
+            "price": 99875,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Ribbon",
+            "price": 80750,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Ripple",
+            "price": 106250,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Strike",
+            "price": 93500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Swirl",
+            "price": 63750,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Tapir",
+            "price": 78625,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Varnish",
+            "price": 85000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Vipera",
+            "price": 99875,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Wrought",
+            "price": 59500,
+            "keyword": "Vigil"
         },
     ],
     "secondary": [
@@ -3115,6 +3654,539 @@ window.marketplaceItems = {
             "price": 68000,
             "keyword": "Thorntail"
         },
+
+
+        // misc secondaries
+        {
+            "name": "Aberration: Chess",
+            "price": 68000,
+            "keyword": "Aberration"
+        },
+        {
+            "name": "Aberration: Hawkmoth",
+            "price": 76500,
+            "keyword": "Aberration"
+        },
+        {
+            "name": "Aberration: Saturn",
+            "price": 68000,
+            "keyword": "Aberration"
+        },
+        {
+            "name": "Aether: Hawkmoth",
+            "price": 76500,
+            "keyword": "Aether"
+        },
+        {
+            "name": "Aether: Silkspot",
+            "price": 68000,
+            "keyword": "Aether"
+        },
+        {
+            "name": "Auraboa: Chess",
+            "price": 68000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Hawkmoth",
+            "price": 76500,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Saturn",
+            "price": 68000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Seraph",
+            "price": 53125,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Silkspot",
+            "price": 68000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Tear",
+            "price": 68000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Thread",
+            "price": 68000,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Banescale: Chess",
+            "price": 68000,
+            "keyword": "Banescale"
+        },
+        {
+            "name": "Banescale: Hawkmoth",
+            "price": 76500,
+            "keyword": "Banescale"
+        },
+        {
+            "name": "Banescale: Saturn",
+            "price": 68000,
+            "keyword": "Banescale"
+        },
+        {
+            "name": "Chorus: Blaze",
+            "price": 68000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Breakup",
+            "price": 85000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Celebration",
+            "price": 77350,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Chess",
+            "price": 68000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Coil",
+            "price": 85000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Diamondback",
+            "price": 80750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Edged",
+            "price": 51000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Flair",
+            "price": 70125,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Hawkmoth",
+            "price": 76500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Lacquer",
+            "price": 72250,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Larvae",
+            "price": 76500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Marbled",
+            "price": 55250,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Mottle",
+            "price": 51000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Paint",
+            "price": 70125,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Rex",
+            "price": 78200,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Saddle",
+            "price": 63750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Seraph",
+            "price": 53125,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Spire",
+            "price": 46750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Striation",
+            "price": 51000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Tear",
+            "price": 68000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Thread",
+            "price": 68000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Dusthide: Arowana",
+            "price": 59500,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Choir",
+            "price": 76500,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Diamondback",
+            "price": 80750,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Hawkmoth",
+            "price": 76500,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Hypnotic",
+            "price": 78625,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Marbled",
+            "price": 55250,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Mottle",
+            "price": 51000,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Rosette",
+            "price": 42500,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Silkspot",
+            "price": 68000,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Striation",
+            "price": 51000,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Tear",
+            "price": 68000,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Everlux: Choir",
+            "price": 76500,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Diamondback",
+            "price": 80750,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Peregrine",
+            "price": 59500,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Rosette",
+            "price": 42500,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Saddle",
+            "price": 63750,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Everlux: Tear",
+            "price": 68000,
+            "keyword": "Everlux"
+        },
+        {
+            "name": "Gaoler: Hawkmoth",
+            "price": 76500,
+            "keyword": "Gaoler"
+        },
+        {
+            "name": "Gaoler: Saturn",
+            "price": 68000,
+            "keyword": "Gaoler"
+        },
+        {
+            "name": "Secondary: Hawkmoth",
+            "price": 153000,
+            "keyword": "Modern"
+        },
+        {
+            "name": "Secondary: Larvae",
+            "price": 153000,
+            "keyword": "Modern"
+        },
+        {
+            "name": "Secondary: Silkspot",
+            "price": 136000,
+            "keyword": "Modern"
+        },
+        {
+            "name": "Secondary: Tear",
+            "price": 136000,
+            "keyword": "Modern"
+        },
+        {
+            "name": "Sandsurge: Silkspot",
+            "price": 68000,
+            "keyword": "Sandsurge"
+        },
+        {
+            "name": "Thorntail: Arowana",
+            "price": 59500,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Blaze",
+            "price": 68000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Blend",
+            "price": 42500,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Choir",
+            "price": 76500,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Croc",
+            "price": 70125,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Current",
+            "price": 70125,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Daub",
+            "price": 70125,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Diamondback",
+            "price": 80750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Drip",
+            "price": 70125,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Dye",
+            "price": 68000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Hypnotic",
+            "price": 78625,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Lacquer",
+            "price": 72250,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Mottle",
+            "price": 51000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Paint",
+            "price": 70125,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Rosette",
+            "price": 42500,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Saddle",
+            "price": 63750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Seraph",
+            "price": 53125,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Signal",
+            "price": 63750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Silkspot",
+            "price": 68000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Striation",
+            "price": 51000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Tear",
+            "price": 68000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Undertide: Hawkmoth",
+            "price": 76500,
+            "keyword": "Undertide"
+        },
+        {
+            "name": "Undertide: Silkspot",
+            "price": 68000,
+            "keyword": "Undertide"
+        },
+        {
+            "name": "Veilspun: Chess",
+            "price": 68000,
+            "keyword": "Veilspun"
+        },
+        {
+            "name": "Veilspun: Tear",
+            "price": 68000,
+            "keyword": "Veilspun"
+        },
+        {
+            "name": "Vigil: Arowana",
+            "price": 59500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Blaze",
+            "price": 68000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Blend",
+            "price": 42500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Chess",
+            "price": 68000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Clouded",
+            "price": 59500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Coil",
+            "price": 85000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Current",
+            "price": 70125,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Daub",
+            "price": 70125,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Eel",
+            "price": 65875,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Eye Spots",
+            "price": 46750,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Hypnotic",
+            "price": 78625,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Lacquer",
+            "price": 72250,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Larvae",
+            "price": 76500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Marbled",
+            "price": 55250,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Mottle",
+            "price": 51000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Oxidize",
+            "price": 68850,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Paint",
+            "price": 70125,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Rosette",
+            "price": 42500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Silkspot",
+            "price": 68000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Spire",
+            "price": 46750,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Striation",
+            "price": 51000,
+            "keyword": "Vigil"
+        },
     ],
     "tertiary": [
         {
@@ -4113,6 +5185,244 @@ window.marketplaceItems = {
             "name": "Thorntail: Wool",
             "price": 63750,
             "keyword": "Thorntail"
+        },
+
+        // misc tertiaries
+
+        {
+            "name": "Auraboa: Chitin",
+            "price": 76500,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Auraboa: Whiskers",
+            "price": 93500,
+            "keyword": "Auraboa"
+        },
+        {
+            "name": "Chorus: Barnacle",
+            "price": 63750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Chitin",
+            "price": 76500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Contour",
+            "price": 63750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Darts",
+            "price": 72250,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Fishbone",
+            "price": 80750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Ghost",
+            "price": 68000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Jellyfish",
+            "price": 85000,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Kumo",
+            "price": 59500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Quartz",
+            "price": 76500,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Spines",
+            "price": 80750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Thylacine",
+            "price": 65875,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Underbelly",
+            "price": 63750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Willow",
+            "price": 78625,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Chorus: Wool",
+            "price": 63750,
+            "keyword": "Chorus"
+        },
+        {
+            "name": "Dusthide: Agate",
+            "price": 72250,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Chitin",
+            "price": 76500,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Lace",
+            "price": 59500,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Paradise",
+            "price": 80750,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Thylacine",
+            "price": 65875,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Dusthide: Wool",
+            "price": 63750,
+            "keyword": "Dusthide"
+        },
+        {
+            "name": "Thorntail: Crackle",
+            "price": 80750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Fishbone",
+            "price": 80750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Gecko",
+            "price": 72250,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Ghost",
+            "price": 68000,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Kumo",
+            "price": 59500,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Paradise",
+            "price": 80750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Peacock",
+            "price": 63750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Runes",
+            "price": 80750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Spines",
+            "price": 80750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Underbelly",
+            "price": 63750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Thorntail: Wool",
+            "price": 63750,
+            "keyword": "Thorntail"
+        },
+        {
+            "name": "Vigil: Agate",
+            "price": 72250,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Barnacle",
+            "price": 63750,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Crest",
+            "price": 80750,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Fangs",
+            "price": 63750,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Gecko",
+            "price": 72250,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Ghost",
+            "price": 68000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Kumo",
+            "price": 59500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Plating",
+            "price": 76500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Quagga",
+            "price": 59500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Rift",
+            "price": 68000,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Rooster",
+            "price": 70550,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Thorns",
+            "price": 76500,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Underbelly",
+            "price": 63750,
+            "keyword": "Vigil"
+        },
+        {
+            "name": "Vigil: Willow",
+            "price": 78625,
+            "keyword": "Vigil"
         },
     ],
     "specialty" : [

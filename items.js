@@ -103,10 +103,10 @@ window.marketplaceItems = {
             "keyword": "Ancient"        
         },
         {
-            "keyword": "Vigil",
             "name": "Ancient: Vigil",
             "price": 233750,
             "item-type": "Breed Change",
+            "keyword": "Ancient",
         }
     ],
     "primary": [

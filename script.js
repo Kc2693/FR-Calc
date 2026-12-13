@@ -186,7 +186,7 @@ function addFestivalSkins() {
 }
 
 function addLimitedEdition() {
-    let quantity = $('.lmtedit-quantity').val();
+    let quantity = $('.lmtedit-quantity').val() || 0;
 
     return (quantity * 233750);
 }
